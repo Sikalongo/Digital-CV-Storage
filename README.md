@@ -1,4 +1,4 @@
-# Digital CV Vault Website
+# Digital CV Storage Website
 
 Student Name: [Ronister Sikalongo]
 Student ID: [2410487853]
@@ -8,7 +8,7 @@ GitHub Repository: [Paste Repository Link]
 
 ## Question 1: Website Creation
 
-I created a website called **Digital CV Vault**. The purpose of this website is to allow users to store their CVs digitally so they can easily access them if they lose the hard copy. The website allows users to upload CV details, preview CV information, and contact support.
+I created a website called **Digital CV Storage**. The purpose of this website is to allow users to store their CVs digitally so they can easily access them if they lose the hard copy. The website allows users to upload CV details, preview CV information, and contact support.
 
 The website demonstrates the use of HTML elements, attributes, and semantic structure.
 
@@ -126,3 +126,4 @@ The HTML code was tested in a browser to ensure proper structure and functionali
 ### 3. Future Improvements
 
 If more time was available, I would add CSS styling, user authentication, and real file storage.
+
